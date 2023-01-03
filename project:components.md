@@ -6,7 +6,7 @@
 | `backend bindings`               | [johannesloetzsch](https://github.com/johannesloetzsch)                                           | typescript, codegen, react-query, openpgpjs |                                                                    |       |
 | `backend`                        | [johannesloetzsch](https://github.com/johannesloetzsch)                                           | clojure, reitit (rest), specialist-server (graphql) | | give solid a trial |
 | `app` (builds + main page)       | [johannesloetzsch](https://github.com/johannesloetzsch)                                           | nix, typescript                              |                                                               |       |
-| project `website`                | [johannesloetzsch](https://github.com/johannesloetzsch)                                           | typescript, nextjs                      | markdown-it, mermaid                                          | contains some basic information about the project + documentation + demo |
+| project `website`                | [johannesloetzsch](https://github.com/johannesloetzsch)                                           | typescript, nextjs                      | mdbook or (markdown-it + mermaid)                             | contains some basic information about the project + documentation + demo |
 
 ## Other skills & tasks
 | skills / task                           | who |
