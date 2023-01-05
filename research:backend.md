@@ -8,3 +8,4 @@
 | [fluree db](https://github.com/fluree/d)                      | yes              | js, jvm, bb     | sparql, graphql, flureeql | [fluree schema](https://developers.flur.ee/docs/guides/schema/1/) | [fluree ledger](https://github.com/fluree/ledger)         | json-ld       | yes (timetravel queries) |       |
 | [solid](https://solidproject.org/)                            | (yes)            | js, …           |                           | ? | pods | | | ? |
 | [comunica](https://github.com/comunica/comunica)              | no?              | js              | sparql, graphql           | ? | ? | | | ? |
+| [jena/aristotle](https://github.com/arachne-framework/aristotle) | no            | jvm             | sparql                    | (rdf, owl) | jena | rdf, owl | no | |
