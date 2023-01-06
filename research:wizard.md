@@ -11,3 +11,6 @@ bestehende Lösungen
 | Google Forms |                                             |                                          |                                         |                         |                            |                 |
 | Zoho Survey  |                                             |                                          | gut bedienbar                      |                         |                            | Commercial/SaaS |
 | WP Polls     |                                             | eher für kurze Online Polls              |                                         |                         |                            |                 |
+|[Nextcloud forms](https://apps.nextcloud.com/apps/forms)|||||||
+|[Tripetto](https://tripetto.com/)|||||||
+|[Typeforms](https://www.typeform.com/)|||||||
