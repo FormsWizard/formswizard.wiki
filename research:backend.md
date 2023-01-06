@@ -7,5 +7,5 @@
 | [xtdb](https://xtdb.com)                                      | no               | jvm             | datalog, sparql, sql      | free | [many](https://docs.xtdb.com/storage/)                  | edn [records](https://www.xtdb.com/blog/xtdb-strength-of-the-record/), json, yaml | yes ([bitemporal](https://docs.xtdb.com/concepts/bitemporality/)) | good experience
 | [fluree db](https://github.com/fluree/d)                      | yes              | js, jvm, bb     | sparql, graphql, flureeql | [fluree schema](https://developers.flur.ee/docs/guides/schema/1/) | [fluree ledger](https://github.com/fluree/ledger)         | json-ld       | yes (timetravel queries) |       |
 | [solid](https://solidproject.org/)                            | (yes)            | js, …           |                           | ? | pods | | | ? |
-| [comunica](https://github.com/comunica/comunica)              | no?              | js              | sparql, graphql           | ? | ? | | | ? |
+| [comunica](https://github.com/comunica/comunica)              | yes              | js              | sparql, graphql           | ? | ? | | | ? |
 | [jena/aristotle](https://github.com/arachne-framework/aristotle) | no            | jvm             | sparql                    | (rdf, owl) | jena | rdf, owl | no | |
