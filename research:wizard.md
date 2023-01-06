@@ -1,0 +1,12 @@
+bestehende Lösungen
+==
+
+| **Name**     | **Demos**                                   | **Beschreibung**                         | **Feature**                             | **Antifeature**         | **Anfängerfreundlichkeit** | **Lizens**      |
+|--------------|---------------------------------------------|------------------------------------------|-----------------------------------------|-------------------------|----------------------------|-----------------|
+| Office365    | https://www.youtube.com/watch?v=yj-RzteQiIw | Umfragen erstellen/Wizards               | sehr Intuitiv                           |                         | ⭐⭐⭐⭐⭐                      | Commercial/SaaS |
+| MS Access    |                                             | Formulargeneratur für Access DB Tabellen | erst Tabellen erstellen/Schemagetrieben |                         | ⭐⭐⭐                        |                 |
+| WP Forms     | https://www.youtube.com/watch?v=Cb0oyq6yqaQ |                                          | UX durchdacht, aber bereits             |                         | ⭐⭐⭐⭐                       | commercial      |
+| Lime Survery | https://www.youtube.com/watch?v=7yx6kSK6Ar4 | komplexe Umfragen erstellen              |                                         | sehr technisch und boxy | ⭐                          | OpenSource      |
+| Crypt[o]pads |                                             |                                          |                                         |                         |                            |                 |
+| Google Forms |                                             |                                          |                                         |                         |                            |                 |
+| WP Polls     |                                             | eher für kurze Online Polls              |                                         |                         |                            |                 |
