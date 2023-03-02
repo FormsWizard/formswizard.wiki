@@ -9,6 +9,8 @@ bestehende Lösungen
 | Lime Survey | https://www.youtube.com/watch?v=7yx6kSK6Ar4 | komplexe Umfragen erstellen              |                                         | sehr technisch und boxy | ⭐                          | OpenSource      |
 | Crypt[o]pads |                                             |                                          |                                         |                         |                            |                 |
 | Google Forms |                                             |                                          |                                         |                         |                            |                 |
+| [Airtable](https://www.airtable.com/) |                                             |                                          |                                         |                         |                            |                 |
+| [NocoDB](https://prototypefund.de/project/erweiterung-einer-no-code-plattform-fuer-humanitaere-krisenreaktionen/) |                                             |                                          |                                         |                         |                            |                 |
 | Zoho Survey  |                                             |                                          | gut bedienbar                      |                         |                            | Commercial/SaaS |
 | WP Polls     |                                             | eher für kurze Online Polls              |                                         |                         |                            |                 |
 |[Nextcloud forms](https://apps.nextcloud.com/apps/forms)|||||||
