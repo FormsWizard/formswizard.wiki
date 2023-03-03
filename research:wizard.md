@@ -14,6 +14,7 @@ bestehende Lösungen
 | Zoho Survey  |                                             |                                          | gut bedienbar                      |                         |                            | Commercial/SaaS |
 | WP Polls     |                                             | eher für kurze Online Polls              |                                         |                         |                            |                 |
 |[Nextcloud forms](https://apps.nextcloud.com/apps/forms)|||||||
+|[EU Survey](https://ec.europa.eu/eusurvey/)|||||||
 |[Tripetto](https://tripetto.com/)|||||||
 |[Typeforms](https://www.typeform.com/)|||||||
 |[Jotforms](https://www.jotform.com/)|||||||
