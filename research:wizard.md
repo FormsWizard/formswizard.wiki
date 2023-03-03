@@ -16,3 +16,4 @@ bestehende Lösungen
 |[Nextcloud forms](https://apps.nextcloud.com/apps/forms)|||||||
 |[Tripetto](https://tripetto.com/)|||||||
 |[Typeforms](https://www.typeform.com/)|||||||
+|[Jotforms](https://www.jotform.com/)|||||||
