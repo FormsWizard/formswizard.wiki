@@ -1,11 +1,11 @@
 bestehende Lösungen
 ==
 
-| **Name**     | **Demos**                                   | **Beschreibung**                         | **Feature**                             | **Antifeature**         | **Anfängerfreundlichkeit** | **Lizens**      |
+| **Name**     | **Demos**                                   | **Beschreibung**                         | **Features**                             | **Antifeature**         | **Anfängerfreundlichkeit** | **Lizens**      |
 |--------------|---------------------------------------------|------------------------------------------|-----------------------------------------|-------------------------|----------------------------|-----------------|
 | Office365    | https://www.youtube.com/watch?v=yj-RzteQiIw | Umfragen erstellen/Wizards               | sehr Intuitiv                           |                         | ⭐⭐⭐⭐⭐                      | Commercial/SaaS |
 | MS Access    |                                             | Formulargeneratur für Access DB Tabellen | erst Tabellen erstellen/Schemagetrieben |                         | ⭐⭐⭐                        |                 |
-| WP Forms     | https://www.youtube.com/watch?v=Cb0oyq6yqaQ |                                          | UX durchdacht, aber bereits             |                         | ⭐⭐⭐⭐                       | commercial      |
+| WP Forms     | https://www.youtube.com/watch?v=Cb0oyq6yqaQ |                                          | UX durchdacht, aber bereits [...]; Spamschutz durch hCaptcha Option, sowie optionaler Schutz durch auszuschließende Mailaccounts               |                         | ⭐⭐⭐⭐                       | commercial      |
 | Lime Survey | https://www.youtube.com/watch?v=7yx6kSK6Ar4 | komplexe Umfragen erstellen              |                                         | sehr technisch und boxy | ⭐                          | OpenSource      |
 | Crypt[o]pads |                                             |                                          |                                         |                         |                            |                 |
 | Google Forms |                                             |                                          |                                         |                         |                            |                 |
