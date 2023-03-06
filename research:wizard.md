@@ -5,7 +5,7 @@ bestehende Lösungen
 |--------------|---------------------------------------------|------------------------------------------|-----------------------------------------|-------------------------|----------------------------|-----------------|
 | Office365    | https://www.youtube.com/watch?v=yj-RzteQiIw | Umfragen erstellen/Wizards               | sehr Intuitiv, simple gehalten, minimierte Kategorien moeglich, incl Auswertungkomponente                           |                         | ⭐⭐⭐⭐⭐                      | Commercial/SaaS |
 | MS Access    |                                             | Formulargeneratur für Access DB Tabellen | erst Tabellen erstellen/Schemagetrieben |                         | ⭐⭐⭐                        |                 |
-| WP Forms     | https://www.youtube.com/watch?v=Cb0oyq6yqaQ |                                          | UX durchdacht, aber bereits [...] -> Uebersichtlichkeit ind er Erstellung funktioniert sehr gut; Spamschutz durch hCaptcha Option, sowie optionaler Schutz durch auszuschließende Mailaccounts               |                         | ⭐⭐⭐⭐                       | commercial      |
+| WP Forms     | https://www.youtube.com/watch?v=Cb0oyq6yqaQ |                                          | UX durchdacht, aber bereits [...] -> Uebersichtlichkeit in der Erstellung funktioniert sehr gut; Spamschutz durch hCaptcha Option, sowie optionaler Schutz durch auszuschließende Mailaccounts               |                         | ⭐⭐⭐⭐                       | commercial      |
 | Lime Survey | https://www.youtube.com/watch?v=7yx6kSK6Ar4 | komplexe Umfragen erstellen              |                                         | sehr technisch und boxy | ⭐                          | OpenSource      |
 | Crypt[o]pads |                                             |                                          |                                         |                         |                            |                 |
 | Google Forms |                                             |                                          |                                         |                         |                            |                 |
@@ -17,4 +17,31 @@ bestehende Lösungen
 |[EU Survey](https://ec.europa.eu/eusurvey/)|||||||
 |[Tripetto](https://tripetto.com/)|||||||
 |[Typeforms](https://www.typeform.com/)|||||||
-|[Jotforms](https://www.jotform.com/)|||||||
+|[Jotforms](https://www.jotform.com/)|https://www.youtube.com/watch?v=32E3-oApdXc ||Options: // General provided options:
+
+PUBLISH
+- publish Form
+- Share as Template
+- Assign Form
+- create Prefill
+
+[- create an app
+- view apps]
+
+DATA
+- Submissions
+- Inbox
+- Form Analytics
+- Create Report
+- Create PDF Document
+- Create Approval Flow
+FORM
+- view
+- edit
+- settings
+- rename
+- clone
+- disable
+- revision history
+- archive
+- delete||||
