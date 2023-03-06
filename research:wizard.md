@@ -17,31 +17,4 @@ bestehende Lösungen
 |[EU Survey](https://ec.europa.eu/eusurvey/)|||||||
 |[Tripetto](https://tripetto.com/)|||||||
 |[Typeforms](https://www.typeform.com/)|||||||
-|[Jotforms](https://www.jotform.com/)|https://www.youtube.com/watch?v=32E3-oApdXc ||Options: // General provided options:
-
-PUBLISH
-- publish Form
-- Share as Template
-- Assign Form
-- create Prefill
-
-[- create an app
-- view apps]
-
-DATA
-- Submissions
-- Inbox
-- Form Analytics
-- Create Report
-- Create PDF Document
-- Create Approval Flow
-FORM
-- view
-- edit
-- settings
-- rename
-- clone
-- disable
-- revision history
-- archive
-- delete||||
+|[Jotforms](https://www.jotform.com/)|https://www.youtube.com/watch?v=32E3-oApdXc ||Options: General provided options: PUBLISH - publish Form - Share as Template - Assign Form - create Prefill [- create an app - view apps]  DATA - Submissions - Inbox - Form Analytics - Create Report - Create PDF Document - Create Approval Flow FORM - view - edit - settings - rename - clone - disable - revision history - archive - delete||||
