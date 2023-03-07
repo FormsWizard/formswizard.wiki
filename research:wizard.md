@@ -1,7 +1,7 @@
 bestehende Lösungen
 ==
 
-| **Name**     | **Demos**                                   | **Beschreibung**                         | **Features**                             | **Antifeature**         | **Anfängerfreundlichkeit** | **Lizens**      |
+| **Name**     | **Demos**                                   | **Beschreibung**                         | **Features**                             | **Antifeature**         | **Anfängerfreundlichkeit** | **Lizens**      | nice2haves
 |--------------|---------------------------------------------|------------------------------------------|-----------------------------------------|-------------------------|----------------------------|-----------------|
 | Office365    | https://www.youtube.com/watch?v=yj-RzteQiIw | Umfragen erstellen/Wizards               | sehr Intuitiv, simple gehalten, minimierte Kategorien moeglich, incl Auswertungkomponente                           |                         | ⭐⭐⭐⭐⭐                      | Commercial/SaaS |
 | MS Access    |                                             | Formulargeneratur für Access DB Tabellen | erst Tabellen erstellen/Schemagetrieben |                         | ⭐⭐⭐                        |                 |
@@ -13,10 +13,9 @@ bestehende Lösungen
 | [NocoDB](https://prototypefund.de/project/erweiterung-einer-no-code-plattform-fuer-humanitaere-krisenreaktionen/) |                                             |                                          |                                         |                         |                            |                 |
 | Zoho Survey  |                                             |                                          | gut bedienbar                      |                         |                            | Commercial/SaaS |
 | WP Polls     |                                             | eher für kurze Online Polls              |                                         |                         |                            |                 |
-|[Nextcloud forms](https://apps.nextcloud.com/apps/forms)|||||||
-|[EU Survey](https://ec.europa.eu/eusurvey/)|||||||
-|[Tripetto](https://tripetto.com/)|||||||
-|[Typeforms](https://www.typeform.com/)|||||||
-|[Jotforms](https://www.jotform.com/)|https://www.youtube.com/watch?v=32E3-oApdXc |Formular Generator fuer Formulare mit verschiedenen Security Modi und gut umgesetzten Einstellungsmoeglichkeiten. Nach erster Durchsicht keine (?) Auswertung/ Visualisierung der Daten. Sehr angenehmes Layout |Options: General provided options: PUBLISH - publish Form - Share as Template - Assign Form - create Prefill [- create an app - view apps]  DATA - Submissions - Inbox - Form Analytics - Create Report - Create PDF Document - Create Approval Flow FORM - view - edit - settings - rename - clone - disable - revision history - archive - delete //////// 
-Gute Ideen: Form auch als PDF-Formular exportierbar (zb fuer Offline Datenerhebung) Sharing Options: via link und optional plus extra Passwort||||
-|[CognitoForms](https://www.cognitoforms.com/)|||||||
+|[Nextcloud forms](https://apps.nextcloud.com/apps/forms)||||||||
+|[EU Survey](https://ec.europa.eu/eusurvey/)||||||||
+|[Tripetto](https://tripetto.com/)||||||||
+|[Typeforms](https://www.typeform.com/)||||||||
+|[Jotforms](https://www.jotform.com/)|https://www.youtube.com/watch?v=32E3-oApdXc |Formular Generator fuer Formulare mit verschiedenen Security Modi und gut umgesetzten Einstellungsmoeglichkeiten. Nach erster Durchsicht keine (?) Auswertung/ Visualisierung der Daten. Sehr angenehmes Layout |Options: General provided options: PUBLISH - publish Form - Share as Template - Assign Form - create Prefill [- create an app - view apps]  DATA - Submissions - Inbox - Form Analytics - Create Report - Create PDF Document - Create Approval Flow FORM - view - edit - settings - rename - clone - disable - revision history - archive - delete //////// Gute Ideen: Form auch als PDF-Formular exportierbar (zb fuer Offline Datenerhebung) Sharing Options: via link und optional plus extra Passwort|||||
+|[CognitoForms](https://www.cognitoforms.com/)||||||||
