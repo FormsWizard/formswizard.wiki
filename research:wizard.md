@@ -1,8 +1,8 @@
 bestehende Lösungen
 ==
 
-| **Name**     | **Demos**                                   | **Beschreibung**                         | **Features**                             | **Antifeature**         | **Anfängerfreundlichkeit** | **Lizens**      | nice2haves
-|--------------|---------------------------------------------|------------------------------------------|-----------------------------------------|-------------------------|----------------------------|-----------------|
+| **Name**     | **Demos**                                   | **Beschreibung**                         | **Features**                             | **Antifeature**         | **Anfängerfreundlichkeit** | **Lizens**      | nice2haves |
+|--------------|---------------------------------------------|------------------------------------------|-----------------------------------------|-------------------------|----------------------------|-----------------|-----------------|
 | Office365    | https://www.youtube.com/watch?v=yj-RzteQiIw | Umfragen erstellen/Wizards               | sehr Intuitiv, simple gehalten, minimierte Kategorien moeglich, incl Auswertungkomponente                           |                         | ⭐⭐⭐⭐⭐                      | Commercial/SaaS |
 | MS Access    |                                             | Formulargeneratur für Access DB Tabellen | erst Tabellen erstellen/Schemagetrieben |                         | ⭐⭐⭐                        |                 |
 | WP Forms     | https://www.youtube.com/watch?v=Cb0oyq6yqaQ |                                          | UX durchdacht, aber bereits [...] -> Uebersichtlichkeit in der Erstellung funktioniert sehr gut; Spamschutz durch hCaptcha Option, sowie optionaler Schutz durch auszuschließende Mailaccounts               |                         | ⭐⭐⭐⭐                       | commercial      |
