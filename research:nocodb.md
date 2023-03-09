@@ -60,6 +60,8 @@
 
 \- no customizable styles
 
+\- not translatable forms
+
 ## \- limited datatypes
 \- effort to extend them (due to design decisions)
 
@@ -69,6 +71,11 @@
 \- types are hard coding "UI-Type" to db datatypes
 
 \- db schema needs be updated for new "UI-Types" and views
+
+### \- no support for configuration tables (first class citizens)
+\- no translations
+
+\-  enums can not be feed from tables
 
 ## \- limited views
 ### \- no nested renderers/views
