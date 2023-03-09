@@ -2,6 +2,8 @@
 
 |                                                               | serverless usage | runtimes        | query languages           | schema | storage backends | serialisation | immutable data | notes |
 |---------------------------------------------------------------|------------------|-----------------|---------------------------|--------|-----------------------------------------------------------------------------|---------------|----------------|-------|
+| [NocoDB](https://github.com/FormsWizard/formswizard/wiki/research:nocodb) | yes  | js              | rest, (graphql), sql      | sql    | sqlite, postgres, mysql | db primitives | no | |
+| Nextcloud                                                     | yes              | js, php         | rest                      | none   | | odt, xlsx, csv | (versioning) | |
 | [specialist-server](https://github.com/ajk/specialist-server) | (yes)            | (js), jvm, (bb) | graphql                   | spec, (graphqlsdl) | independent | edn, json, yaml | backend dependent | small, readable codebase |
 | [pyramid](https://github.com/lilactown/pyramid)               | yes              | js, jvm, bb     | datalog, eql              | free | independent | edn entity maps | optional | thin library |
 | [oxigraph](https://github.com/oxigraph/oxigraph/tree/main/js) | yes              | js, rust, py    | sparql                    | free | rocksdb          | quads         | no             |      |
