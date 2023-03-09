@@ -27,6 +27,11 @@
 
 ### \+ Webhooks
 
+## \+ links between tables
+* [Link To Another Record](https://docs.nocodb.com/setup-and-usages/link-to-another-record)
+* [Lookup](https://docs.nocodb.com/setup-and-usages/lookup)
+* [Rollup](https://docs.nocodb.com/setup-and-usages/rollup)
+
 ## supporting several sql databases
 
 ## import/export (with limitations)
