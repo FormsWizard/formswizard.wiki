@@ -19,3 +19,7 @@ bestehende Lösungen
 |[Typeforms](https://www.typeform.com/)||||||||
 |[Jotforms](https://www.jotform.com/)|https://www.youtube.com/watch?v=32E3-oApdXc |Formular Generator fuer Formulare mit verschiedenen Security Modi und gut umgesetzten Einstellungsmoeglichkeiten. Nach erster Durchsicht keine (?) Auswertung/ Visualisierung der Daten. Sehr angenehmes Layout |Options: General provided options: PUBLISH - publish Form - Share as Template - Assign Form - create Prefill [- create an app - view apps]  DATA - Submissions - Inbox - Form Analytics - Create Report - Create PDF Document - Create Approval Flow FORM - view - edit - settings - rename - clone - disable - revision history - archive - delete ||||Gute Ideen: Form auch als PDF-Formular exportierbar (zb fuer Offline Datenerhebung) Sharing Options: via link und optional plus extra Passwort|
 |[CognitoForms](https://www.cognitoforms.com/)||||||||
+|[ODK](https://getodk.org/)|||||| Commercial/SaaS ||
+|[kobotoolbox](https://www.kobotoolbox.org/)||||||||
+|[formsflow.ai](https://github.com/AOT-Technologies/forms-flow-ai)||||||Apache License||
+
