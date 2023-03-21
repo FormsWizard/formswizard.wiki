@@ -6,7 +6,7 @@ Da er ständig unterwegs ist, benötigt er für die Verarbeitung seiner Listen e
 
 Anwendungsfälle:
 ## 1. **Einkauf**
-In Werftzeiten und während Missionsvorbereitung sind viele Einkäufe nötig. Der Logistiker hilft der Crew alle Besorgungen rechtzeitig zu erledigen. Vieles kann in Geschäften im Umland gekauft werden, anderes kann nur online bestellt werden und wird entweder ans Office oder direkt in die Werft geliefert. Im Fall von Online-Bestellungen wird mit einer Mitarbeiterin im Büro zusammen gearbeitet. Eine besondere Herausforderung ist die Übergabe aller relevanten Informationen, wenn der Logistiker in den Freizeitausgleich geht und von einem Ehrenamtlichen ersetzt wird.
+In Werftzeiten und während Missionsvorbereitung sind viele Einkäufe nötig. Der Logistiker hilft der Crew alle Besorgungen rechtzeitig zu erledigen. Vieles kann in Geschäften im Umland gekauft werden, anderes kann nur online bestellt werden und wird entweder ans Office oder direkt in die Werft geliefert. Im Fall von Online-Bestellungen wird mit einer Mitarbeiterin im Büro zusammen gearbeitet. Eine besondere Herausforderung ist die Übergabe aller relevanten Informationen, wenn der Logistiker in den Freizeitausgleich geht und von einem Ehrenamtlichen vertreten wird.
 
 | Was                          | Menge     | Für   | Frist | Status           | Geschäft   | Links                                     | Notizen |
 |------------------------------|-----------|-------|-------|------------------|------------|-------------------------------------------|---------|
@@ -30,12 +30,41 @@ Auf den Schiffen gibt es viele mobile Wertgegenstände, die immer wieder an ande
 Das Feld `von` könnte beim Bearbeiten automatisch aus einem Cookie gesetzt werden.
 
 # A. Cab
-(35)
-**Projektmanagerin**
+(35) ist **Projektmanagerin** und immer mit als erste vor Ort, wenn akut Hilfe benötigt wird. Sie ermittelt welche Art von Hilfsangeboten benötigt und von ihrem Verein geleistet werden können. Dafür sammelt sie strukturiert alle wichtigen Informationen, behällt den Überblick und   organisiert effektive Abläufe, damit Spenden und Hilfsangebote schnell bei den Bedürftigen ankommen.
+
+Jede Krisensituation ist anders, weswegen flexible Werkzeuge benötigt werden. Frau A. Cab bringt die Bereitschaft mit, sich auch in komplexe neue Systeme einzuarbeiten. Mit dem zuvor erlernten Wissen, sollte in Notfällen verwendete Software dann aber intuitiv und zuverlässig funktionieren. Das Team von A. Cab besteht zu großen Teilen aus Ehrenamtlichen mit sehr unterschiedlichen technischen Fähigkeiten und Endgeräten. Dennoch ist es wichtig, kollaborativ Daten erheben und auswerten zu können.
 
 Anwendungsfälle:
 ## 1. **Hilfsbedarf**
-## 2. **Hilfsangebote**
+
+| Ort           | Familie | Personen | barrierefreie Unterbringung | Allergien | gewünschter Zielort | Bemerkung                 |
+|---------------|---------|----------|-----------------------------|-----------|---------------------|---------------------------|
+| Vyšné Nemecké | S.      | 4        | [ ]                         | `Katzen`  | Leipzig             |                           |
+| Vyšné Nemecké | T.      | 1        | [x]                         |           |                     | Liegendtransport benötigt |
+
+| Hilfsgüter             | nach     | 
+|------------------------|----------|
+| Generatoren            | `Odessa` |
+| Taschenlampen          | `Odessa` |
+| Pullover               | `Odessa` |
+| medizinisches Material | `Kiew`   |
+
+## 2. **Hilfsangebote** / **Ressourcen**
+
+| Name         | Adresse   | Betten | barrierefreie Unterbringung | Haustiere | Mail           | Kontaktmöglichkeiten | Bemerkung |
+|--------------|-----------|--------|-----------------------------|-----------|----------------|----------------------|-----------|
+| F. Reundlich | … Leipzig | 5      | [ ]                         |           | f@reundlich.de | [Tel](), [Signal]()  |           |
+
+| Hilfsgüter             | Menge     | von           | Ort     | verfürbar ab | Bemerkung             |
+|------------------------|-----------|---------------|---------|--------------|-----------------------|
+| medizinisches Material | 350 kg    | KrankenhausXY | Graz    | sofort       |                       |
+| Pullover               | 500 Stück | FirmaUV       | Dresden | sofort       | gegen Spendenquittung |
+| Generatoren            | 4         | FirmaMN       | Dresden | 3.4.         |                       |
+
+| Fahrzeugtyp | Kennzeichen | Sitze | Fahrer       | Kontaktmöglichkeiten         | Ort   | letzes Update | Bemerkung |
+|-------------|-------------|-------|--------------|------------------------------|-------|---------------|-----------|
+| `Kleinbus`  | PIR AT 42   | 9     | A.Ar., R.Um. | [Tel](), [Tel](), [Signal]() | Pirna | 1.4. 13:12    |           |
+
 ## 3. **Mapping Hilfsbedarf auf Hilfsangebote**
 ## 4. Gantt
 
