@@ -82,12 +82,52 @@ Um Tabellen miteinander zu verknüpfen, können Spalten angelegt werden, deren E
 | Testfahrt               | `todo`        | 5.4.     | 1d    | Schiff ins Wasser heben |
 
 # An. Wender
-(40)
-**Crewing**
+(40) kümmert sich um das **Crewing** von Ehrenamtlichen für Werftzeiten und Missionen.
+Sie arbeitet sehr strukturiert und wünscht sich Hilfsmittel um übersichtlich einsehen zu können, welche Personen aus dem Crewing-Pool für eine geplante Aufgabe in Frage kommen. Bestenfalls gibt es Crewing-Fragebögen, aus denen hervorgeht, dass eine qualifizierte Person für den Zeitraum zur Verfügung steht. Ansonsten werden Personen von vergangenen Einsätzen oder die vor längerer Zeit einen Crewing-Fragebogen ausgefüllt haben angefragt.
 
 Anwendungsfälle:
 ## 1. **Crewing-Fragebögen**
+
+Die Crewing-Dokumente sind sehr vertraulich zu behandeln und dürfen nur vom Absender selbst und von den Crewing-Mitarbeitern eingesehen werden.
+
+Zusätzliche Dokumente des Nutzers (Notfallbogen, Zertifikate, …) sollen verlinkt werden.
+
+Mailadressen und Telefonnummern sollen per Link dargestellt werden.
+
+Personen, die länger nicht mehr aktiv waren oder auf die letzten Nachrichten nicht geantwortet haben, sollen als `passiv` getaggt werden.
+
+Es soll einfach einsehbar sein, bei welchen Einsätzen/Werftzeiten die Person aktiv war bzw. eingeplant ist.
+
+Wenn ein neuer Crewing-Fragebogen ausgefüllt wird, sollen automatisch eine Mail an den Absender und eine an das Crewing-Team gesendet werden. Dafür kann ein Plugin verwendet werden, dass die Webhook-Funktionalität nutzt.
+
+| Name             | Gewerke          | Verfügbar in Zeiträumen | Mail                       | Telefon          | Status  | [Einsätze](https://github.com/FormsWizard/formswizard/wiki/ideas%3Apersona/_edit#2-einsatzplanung) | [Gesprächsverlauf](https://github.com/FormsWizard/formswizard/wiki/ideas%3Apersona/_edit#3-gespr%C3%A4chsverlauf) | Notfallbogen | Zertifikate |
+|------------------|------------------|-------------------------|----------------------------|------------------|---------|----------|---|---|---|
+| Maria Musterfrau | `IT`, `Elektrik` | 4.5.-30.5., 7.6.-21.6.  | maria.musterfrau@posteo.de | [0123 456 789]() | `aktiv` | `RA Winterwerft 23` |   | [Notfallbogen.pdf]() | |
+
 ## 2. **Einsatzplanung**
+
+| Einsatz                | von   | bis   |
+|------------------------|-------|-------|
+| RA Winterwerft 23      | 6.2.  | 6.4.  |
+| RA M8                  | 7.4.  | 4.5.  |
+| RA Zwischenwerft M8/M9 | 5.5.  | 23.5. |
+| RA M9                  | 24.5. | 18.6. |
+
+| Einsatz           | Position | Person           | Ankunft | Abfahrt |
+|-------------------|----------|------------------|---------|---------|
+| RA Winterwerft 23 | IT       | Maria Musterfrau | 23.3.   | 5.4.    |
+
+## 3. **Gesprächsverlauf**
+
+Es wird eine einfache Möglichkeit gewünscht, um an eine Auswahl von Personen aus der Crewing-Fragebögen-Liste eine Mail zu versenden.
+
+Für jede Person soll außerdem (möglichst automatisch) festgehalten werden, wann zuletzt kommuniziert wurde. Dafür wäre ein Plugin interessant, dass ein IMAP-Postfach auswertet und pro Nachricht die Gesprächsverlauf-Tabelle mittels API aktuallisiert.
+
+Für Kommunikation über andere Kanäle (Telefon/Messenger) känn die Tabelle händig gepflegt werden.
+
+| Wer                        | Datum  | Richtung |
+|----------------------------|--------|----------|
+| maria.musterfrau@posteo.de | 7.4.23 | `von`    |
 
 # J. Doe
 (30)
