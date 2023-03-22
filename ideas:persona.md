@@ -25,7 +25,7 @@ Auf den Schiffen gibt es viele mobile Wertgegenstände, die immer wieder an ande
 
 | ID       | Item          | Beschreibung                  | vorgesehener Einsatzort | zuletzt inventarisiert   | wo         | von      | Notizen |
 |----------|---------------|-------------------------------|-------------------------|--------------------------|------------|----------|---------|
-| 23421337 | Brückenlaptop | Lenovo Thinkpad T540, schwarz | `RiseAbove Brücke`      | 04.02.23                 | `Sprinter` | `F.Nord` | Soll in Dresden neu installiert werden |
+| 23421337 | Brückenlaptop | Lenovo Thinkpad T470, schwarz | `RiseAbove Brücke`      | 04.02.23                 | `Sprinter` | `F.Nord` | Soll in Dresden neu installiert werden |
 
 Das Feld `von` könnte beim Bearbeiten automatisch aus einem Cookie gesetzt werden.
 
@@ -55,7 +55,7 @@ Anwendungsfälle:
 |--------------|-----------|--------|-----------------------------|-----------|----------------|----------------------|-----------|
 | F. Reundlich | … Leipzig | 5      | [ ]                         |           | f@reundlich.de | [Tel](), [Signal]()  |           |
 
-| Hilfsgüter             | Menge     | von           | Ort     | verfürbar ab | Bemerkung             |
+| Hilfsgüter             | Menge     | von           | Ort     | verfügbar ab | Bemerkung             |
 |------------------------|-----------|---------------|---------|--------------|-----------------------|
 | medizinisches Material | 350 kg    | KrankenhausXY | Graz    | sofort       |                       |
 | Pullover               | 500 Stück | FirmaUV       | Dresden | sofort       | gegen Spendenquittung |
@@ -66,7 +66,20 @@ Anwendungsfälle:
 | `Kleinbus`  | PIR AT 42   | 9     | A.Ar., R.Um. | [Tel](), [Tel](), [Signal]() | Pirna | 1.4. 13:12    |           |
 
 ## 3. **Mapping Hilfsbedarf auf Hilfsangebote**
-## 4. Gantt
+
+Um Tabellen miteinander zu verknüpfen, können Spalten angelegt werden, deren Einträge eine Referenz auf eine Zeile einer anderen Tabelle sind. Wahlweise wird eine bestehende Tabelle um solch eine Spalte erweitert oder eine neue Tabelle mit Referenzen auf mehrere existierende Tabellen wird angelegt.
+
+| Familie | Unterbringung | Status      | Fahrzeug  |
+|---------|---------------|-------------|-----------|
+| S.      | F. Reundlich  | `anreisend` | PIR AT 42 |
+
+## 4. Kanban / Gantt
+
+| Aufgabe                 | Status        | Deadline | Dauer | Abhängigkeiten          |
+|-------------------------|---------------|----------|-------|-------------------------|
+| Lackieren               | `done`        | 3.4.     | 6d    |                         |
+| Schiff ins Wasser heben | `in progress` | 4.4.     | 4h    | Lackieren               |
+| Testfahrt               | `todo`        | 5.4.     | 1d    | Schiff ins Wasser heben |
 
 # An. Wender
 (40)
