@@ -130,10 +130,53 @@ Für Kommunikation über andere Kanäle (Telefon/Messenger) känn die Tabelle h�
 | maria.musterfrau@posteo.de | 7.4.23 | `von`    |
 
 # J. Doe
-(30)
-**Technische Überwachung**, **Technisches Backoffice**
+(30) ist technisch sehr versiert. Er kennt das Schiff sehr genau und begleitet Missionen meist im **Technischen Backoffice**. Mittels einer systematischen **Technischen Überwachung** möchte er Fehler frühzeitig erkennen, um ein stabiles Funktionieren zu gewährleisten.
+Bereits vorhandene Metriken sollen strukturiert erfasst, miteinander korreliert und visualisiert werden.
+
+J. Doe kann programmieren und ist in der Lage die API anzusprechen, um automatisiert Datensätze einzupflegen.
 
 Anwendungsfälle:
 ## 1. **Maschinenlogbuch**
+
+Bisher werden Kennwerte der Maschine in regelmäßigen Intervallen auf Papier notiert. Wenn die Daten digital erfasst werden (händig oder automatisch aus der EngineControl auslesen), können:
+1. Zu erwartende Werte für normale Betriebszustände ermittelt werden (z.B. Verteilungsfunktion für Temperaturen/Drücke sowie Verbrauch und Geschwindigkeit je nach Drehzahl).
+2. Für (aktuelle) Datensätze kann überwacht werden, ob Werte signifikant vom Erwartungswert abweichen.
+3. Indem die Kennwerte ähnlicher Betriebszustände für verschiedene Zeitintervalle verglichen werden, können Trends erkannt werden.
+
+| Drehzahl | Geschwindigkeit | Verbrauch | Getriebetemperatur | Frischkühlwassertemperatur | … |
+|----------|-----------------|-----------|--------------------|----------------------------|---|
+
 ## 2. **Einsatzplanung**
+
+Auf dem Schiff wird mit dem Kartenplotter und dem Brückenlaptop navigiert. Die Positionen der Seenotrettungsschiffe wird via AIS übertragen, Targets müssen händig eingetragen werden.
+
+Um im Backoffice eine Übersichtskarte zu sehen, gibt es derzeit 2 Möglichkeiten:
+1. Auf Website die AIS Daten anzeigen lassen. Das zeigt die Targets aber nicht mit an.
+2. Selbst in geeigneter Kartenanwendung (z.B. OpenCPN) die Daten einpflegen.
+
+Es wäre schön, wenn alle die im dezentralen Backoffice aktiv sind, eine kollaborativ gepflegte Karte sehen könnten.
+Die relevanten AIS-Targets könnten automatisch per API eingepflegt werden.
+Neue oder aktuallisierte Informationen über Targets können händig eingegeben werden. Wenn sich Mails von Alarmphone oder Airborne sinnvoll parsen lassen, könnten Target-Datensätze auch automatisch eingepflegt werden.
+
+| Name    | Position | Kurs    | Geschwindigkeit | letztes Update |
+|---------|----------|---------|-----------------|----------------|
+| RA      | …        | 273     | 12              | -1 min         |
+| LL3     |          |         |                 | -3 days        |
+| SE4     | …        | 200     | 8               | -2 min         |
+| Target1 | …        | 10      | 1               | -55 min        | 
+| Target2 | …        | 355     | 5               | -32 min        |
+
+Auf der Karte kann aus Kurs, Geschwindigkeit und Zeit seit dem letzten Update die erwartete aktuelle Position dargestellt werden. Zusätzlich können die erwarteten Ankunfszeiten berechnet werden.
+
 ## 3. **Monitoring Internet-Uplink**
+
+Für das technische Backoffice wäre es schön nachvollziehen zu können, wie stabil die Internetverbindung funktioniert. Zum einen wäre es während des Einsatzes hilfreich einsehen zu können, ob das Schiff aktuell guten Empfang hat. Weiterhin wäre es zum debuggen nützlich, den Empfang mit anderen Informationen zu korrelieren:
+* Position
+* Heading
+* Wellenhöhe + Wellenrichtung
+
+Letztere Daten könnten von einem Wetterdienst (z.B. als grib-file) abgerufen werden. Latzenz könnte gemessen werden, Empfangsqualität und Heading kann von der ACU abgefragt werden.
+
+| Datetime   | Latenz | Empfangsqualität | Wellenhöhe | Wellenrichtung | Heading | Position |
+|------------|--------|------------------|------------|----------------|---------|----------|
+| 1.3. 03:07 | 701 ms | 85%              | 1.3m       | 85°            | 30°     | …        |
