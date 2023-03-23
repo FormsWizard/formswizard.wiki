@@ -44,6 +44,10 @@
 
 ## \- No end-to-end-encryption
 
+## \- Permissions can't be limited per column (?)
+
+## \- No subscriptions / MQ (?)
+
 ## form views are very limited
 
 ### inspiring "wizard"
