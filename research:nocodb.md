@@ -46,7 +46,7 @@
 
 ## \- Permissions can't be limited per column (?)
 
-## \- No subscriptions / MQ (?)
+## \- No subscriptions / MQ
 
 ## form views are very limited
 
