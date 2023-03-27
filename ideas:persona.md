@@ -30,7 +30,10 @@ Auf den Schiffen gibt es viele mobile Wertgegenstände, die immer wieder an ande
 Das Feld `von` könnte beim Bearbeiten automatisch aus einem Cookie gesetzt werden.
 
 ## 3. **User Flow**
-F. Nord erstellt die Tabellen im table view des formsWizard. Er erstellt eine Spalte und kann dann im Settingsreiter (rechts am Bildschirm) weitere Attribute zur Art des erlaubten Zelleninputs setzen. Wenn er alle notwendigen Spalten in der Tabelle hinzugefuegt, benannt und eingestellt hat, schaut er sich die Formularansicht an. Wenn er vorher auf abschließen/veroeffentlichen klickt, wird er aufgefordert zunaechst die Formularansicht zu pruefen. Hier wird er aufgefordert insbesondere die Formularzeilenueberschriften und Bsptexte zu pruefen/editieren. Diese werden von den Tabellenueberschriften uebernommen, sollen in der Praxis aber mitunter abweichen. Auch kann er auswaehlen, ob bestimmte Tabellenspalten im Form-View ausgeblendet sein sollen. Nach Pruefung kann die Form/Tabellenerzeugung abgeschlossen werden (publish -> back to dashboard oder safe -> back to dashboard).
+- F. Nord erstellt die Tabellen im table view des formsWizard. 
+- Er erstellt eine Spalte und kann dann im Settingsreiter (rechts am Bildschirm) weitere Attribute zur Art des erlaubten Zelleninputs setzen. - Wenn er alle notwendigen Spalten in der Tabelle hinzugefuegt, benannt und eingestellt hat, schaut er sich die Formularansicht an. 
+- Wenn er vorher auf abschließen/veroeffentlichen klickt, wird er aufgefordert zunaechst die Formularansicht zu pruefen. Hier wird er aufgefordert insbesondere die Formularzeilenueberschriften und Bsptexte zu pruefen/editieren. Diese werden von den Tabellenueberschriften uebernommen, sollen in der Praxis aber mitunter abweichen. Auch kann er auswaehlen, ob bestimmte Tabellenspalten im Form-View ausgeblendet sein sollen. 
+- Nach Pruefung kann die Form/Tabellenerzeugung abgeschlossen werden (publish -> back to dashboard oder safe -> back to dashboard).
 
 
 # A. Cab
@@ -90,7 +93,7 @@ Um Tabellen miteinander zu verknüpfen, können Spalten angelegt werden, deren E
 - A. Cab benutzt flexibel die Formular- und die Tabellenansicht beim Generieren mit dem FormWizard. Sie switched auch waehrend des Prozesses in den Ansichten.
 - A. Cab traegt bestehende Daten in die neue Tabelle ein oder importiert diese, sofern moeglich.
 - A. Cab bedenkt auch Sonderfaelle mit conditional logic fuer den Formgenerator.
-- A. Cab speichert die Tabelle zwischen, um sie spaeter fortzufuehren onder erstellt diese im Team.
+- A. Cab speichert die Tabelle zwischen, um sie spaeter fortzufuehren oder erstellt diese im Team.
 
 
 # An. Wender
@@ -140,6 +143,15 @@ Für Kommunikation über andere Kanäle (Telefon/Messenger) känn die Tabelle h�
 | Wer                        | Datum  | Richtung |
 |----------------------------|--------|----------|
 | maria.musterfrau@posteo.de | 7.4.23 | `von`    |
+
+
+## 4. **User Flow**
+- An. Weber nutzt sowohl den Tableview wie auch den Formularview zum Erfassen der relevanten Daten. 
+- Generell ist sie vor allem an den Auswertungstools und grafischer Uebersichtlichkeit interessiert.
+- In den Tabellen soll es durch tags Uebersichtlichkeit und einfache Filterfunktion geben.
+- Auch komplexere Filter wie || und && sollten optional sein.
+- Grafisch interessiert sie die Auswertung insbesondere um Besetzungsluecken und Ueberbesetzung im Ueberblick zu behalten.
+- Moeglicherweise optimiert sie die Tabellen/Formularerfassung nach einer Zeit.
 
 # J. Doe
 (30) ist technisch sehr versiert. Er kennt das Schiff sehr genau und begleitet Missionen meist im **Technischen Backoffice**. Mittels einer systematischen **Technischen Überwachung** möchte er Fehler frühzeitig erkennen, um ein stabiles Funktionieren zu gewährleisten.
