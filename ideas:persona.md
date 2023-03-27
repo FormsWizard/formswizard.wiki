@@ -29,6 +29,10 @@ Auf den Schiffen gibt es viele mobile Wertgegenstände, die immer wieder an ande
 
 Das Feld `von` könnte beim Bearbeiten automatisch aus einem Cookie gesetzt werden.
 
+## 3. **User Flow**
+F. Nord erstellt die Tabellen im table view des formsWizard. Er erstellt eine Spalte und kann dann im Settingsreiter (rechts am Bildschirm) weitere Attribute zur Art des erlaubten Zelleninputs setzen. Wenn er alle notwendigen Spalten in der Tabelle hinzugefuegt, benannt und eingestellt hat, schaut er sich die Formularansicht an. Wenn er vorher auf abschließen/veroeffentlichen klickt, wird er aufgefordert zunaechst die Formularansicht zu pruefen. Hier wird er aufgefordert insbesondere die Formularzeilenueberschriften und Bsptexte zu pruefen/editieren. Diese werden von den Tabellenueberschriften uebernommen, sollen in der Praxis aber mitunter abweichen. Auch kann er auswaehlen, ob bestimmte Tabellenspalten im Form-View ausgeblendet sein sollen. Nach Pruefung kann die Form/Tabellenerzeugung abgeschlossen werden (publish -> back to dashboard oder safe -> back to dashboard).
+
+
 # A. Cab
 (35) ist **Projektmanagerin** und immer mit als erste vor Ort, wenn akut Hilfe benötigt wird. Sie ermittelt welche Art von Hilfsangeboten benötigt und von ihrem Verein geleistet werden können. Dafür sammelt sie strukturiert alle wichtigen Informationen, behällt den Überblick und   organisiert effektive Abläufe, damit Spenden und Hilfsangebote schnell bei den Bedürftigen ankommen.
 
