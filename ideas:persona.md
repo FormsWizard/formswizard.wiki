@@ -85,6 +85,14 @@ Um Tabellen miteinander zu verknüpfen, können Spalten angelegt werden, deren E
 | Schiff ins Wasser heben | `in progress` | 4.4.     | 4h    | Lackieren               |
 | Testfahrt               | `todo`        | 5.4.     | 1d    | Schiff ins Wasser heben |
 
+
+## 5. **User Flow**
+- A. Cab benutzt flexibel die Formular- und die Tabellenansicht beim Generieren mit dem FormWizard. Sie switched auch waehrend des Prozesses in den Ansichten.
+- A. Cab traegt bestehende Daten in die neue Tabelle ein oder importiert diese, sofern moeglich.
+- A. Cab bedenkt auch Sonderfaelle mit conditional logic fuer den Formgenerator.
+- A. Cab speichert die Tabelle zwischen, um sie spaeter fortzufuehren onder erstellt diese im Team.
+
+
 # An. Wender
 (40) kümmert sich um das **Crewing** von Ehrenamtlichen für Werftzeiten und Missionen.
 Sie arbeitet sehr strukturiert und wünscht sich Hilfsmittel um übersichtlich einsehen zu können, welche Personen aus dem Crewing-Pool für eine geplante Aufgabe in Frage kommen. Bestenfalls gibt es Crewing-Fragebögen, aus denen hervorgeht, dass eine qualifizierte Person für den Zeitraum zur Verfügung steht. Ansonsten werden Personen von vergangenen Einsätzen oder die vor längerer Zeit einen Crewing-Fragebogen ausgefüllt haben angefragt.
