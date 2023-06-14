@@ -1,6 +1,6 @@
 ## Namings fuer die Drag'n'Drop- Elemente:
 ### *- Works Good: Optionen in Kategorien sortieren -*
-- [] Single Line Text
+- [x] Single Line Text
 - Paragraph Text
 - Markdown
 - HTML (Achtung falls wir es implementieren: XSS verhindern!)
