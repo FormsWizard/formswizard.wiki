@@ -50,14 +50,14 @@
 
 ---------
 
-##Element Options:
-####Basic: 
+## Element Options:
+#### Basic: 
 - Name
 - Description
 - Required (yes/no)
 - Enable Email confirmation
 
-####Advanced:
+#### Advanced:
 - Field Size
 - Placeholder Text
 - Confirmation Placeholder Text (text repetition)
