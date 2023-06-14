@@ -52,7 +52,7 @@
 
 ## Element Options: [-> fuer aufgehende Detailbox auf rechter Screenseite ]
 #### Basic: 
-- Name
+- Label
 - Description
 - Required (yes/no)
 - Enable Email confirmation
