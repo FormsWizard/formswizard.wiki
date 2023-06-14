@@ -1,6 +1,6 @@
-##Namings fuer die Drag'n'Drop- Elemente:
-###Works Good:
-####Optionen in Kategorien sortieren
+## Namings fuer die Drag'n'Drop- Elemente:
+### Works Good:
+#### Optionen in Kategorien sortieren
 - Single Line Text
 - Paragraph Text
 - HTML
