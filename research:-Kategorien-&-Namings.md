@@ -3,7 +3,7 @@
 - Single Line Text
 - Paragraph Text
 - Markdown
-- HTML
+- HTML (Achtung falls wir es implementieren: XSS verhindern!)
 - Rich Text
 ---------
 - Name
@@ -21,7 +21,7 @@
 ---------
 - hCaptcha
 - Webside/URL
-- Password
+- Password (Prinzipiell möglich. Haben wir dafür einen Usecase? Müssen aufpassen die nutzer nicht zu insentivieren Passwörter unsicher zu speichern…)
 - Rating
 - File Upload
 ---------
