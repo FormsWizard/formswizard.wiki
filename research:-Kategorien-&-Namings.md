@@ -50,16 +50,16 @@
 
 ---------
 
-Element Options:
-Basic: 
-	- Name
-	- Description
-	- Required (yes/no)
-	- Enable Email confirmation
+##Element Options:
+####Basic: 
+- Name
+- Description
+- Required (yes/no)
+- Enable Email confirmation
 
-advanced
-	- Field Size
-	- Placeholder Text
-	- Confirmation Placeholder Text (text repetition)
-	- Default Value
-	- Allow/Denylist (-> zb bei Email input, sodass man spamaccounts blocken kann evtl)
+####Advanced:
+- Field Size
+- Placeholder Text
+- Confirmation Placeholder Text (text repetition)
+- Default Value
+- Allow/Denylist (-> zb bei Email input, sodass man spamaccounts blocken kann evtl)
