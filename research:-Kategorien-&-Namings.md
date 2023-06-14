@@ -55,11 +55,12 @@
 - Label
 - Description
 - Required (yes/no)
-- Enable Email confirmation
+
 
 #### Advanced:
-- Field Size
 - Placeholder Text
 - Confirmation Placeholder Text (text repetition)
 - Default Value
+- Field Size
+- Enable Email confirmation
 - Allow/Denylist (-> zb bei Email input, sodass man spamaccounts blocken kann evtl)
