@@ -2,6 +2,7 @@
 ### *- Works Good: Optionen in Kategorien sortieren -*
 - Single Line Text
 - Paragraph Text
+- Markdown
 - HTML
 - Rich Text
 ---------
