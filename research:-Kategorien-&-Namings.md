@@ -31,6 +31,23 @@
 
 ---------
 
+## Element Options: [-> fuer aufgehende Detailbox auf rechter Screenseite ]
+#### Basic: 
+- Label
+- Description
+- Required (yes/no)
+
+
+#### Advanced:
+- Placeholder Text
+- Confirmation Placeholder Text (text repetition)
+- Default Value
+- Field Size
+- Enable Email confirmation
+- Allow/Denylist (-> zb bei Email input, sodass man spamaccounts blocken kann evtl)
+
+---------
+
 ## FormTypes/Templates:
 
 - order forms
@@ -50,18 +67,3 @@
 - file upload forms
 
 ---------
-
-## Element Options: [-> fuer aufgehende Detailbox auf rechter Screenseite ]
-#### Basic: 
-- Label
-- Description
-- Required (yes/no)
-
-
-#### Advanced:
-- Placeholder Text
-- Confirmation Placeholder Text (text repetition)
-- Default Value
-- Field Size
-- Enable Email confirmation
-- Allow/Denylist (-> zb bei Email input, sodass man spamaccounts blocken kann evtl)
