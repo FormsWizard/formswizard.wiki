@@ -23,7 +23,7 @@
 - Webside/URL
 - Password (Prinzipiell möglich. Haben wir dafür einen Usecase? Müssen aufpassen die nutzer nicht zu insentivieren Passwörter unsicher zu speichern…)
 - Rating
-- File Upload
+- File Upload (size begrenzen?)
 ---------
 - Page Break
 - Section Divider
