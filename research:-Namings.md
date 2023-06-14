@@ -16,35 +16,33 @@
 - questionnaire templates
 - file upload forms
 
-## Namings fuer die Drag'n'Drop- Elemente:
-### Works Good:
-
-#### Optionen in Kategorien sortieren
-*Standard Fields:*
+##Namings fuer die Drag'n'Drop- Elemente:
+###Works Good:
+####Optionen in Kategorien sortieren
 - Single Line Text
 - Paragraph Text
 - HTML
 - Rich Text
-
+---------
 - Name
 - Email
 - Address
-
+---------
 - Numbers
 - Number slider
 - Phone
 - Date / Time
-
+---------
 - Dropdown
 - Multiple Choice
 - Checkboxes
-
+---------
 - hCaptcha
 - Webside/URL
 - Password
 - Rating
 - File Upload
-
+---------
 - Page Break
 - Section Divider
 - Hidden Field
