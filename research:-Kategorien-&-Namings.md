@@ -50,7 +50,7 @@
 
 ---------
 
-## Element Options:
+## Element Options: [-> fuer aufgehende Detailbox auf rechter Screenseite ]
 #### Basic: 
 - Name
 - Description
