@@ -1,6 +1,3 @@
-> **Note**
-> This is for now just a proposal and should be decided by all team members
-
 We use an adaption of [Scrum](https://en.wikipedia.org/wiki/Scrum_(software_development)) with 2-week sprints. [Pair programming](https://en.wikipedia.org/wiki/Pair_programming) is encouraged.
 
 Other methods of [extreme programming](https://en.wikipedia.org/wiki/Extreme_programming) are welcome.
